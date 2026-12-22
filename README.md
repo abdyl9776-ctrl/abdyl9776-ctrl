@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Asif Kamal 👋
 
-<!--
-**abdyl9776-ctrl/abdyl9776-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 Computer Science student at KIU (Karakoram International University)
+- 🌱 Currently learning Medical Billing
+- 💼 Interested in remote administrative work
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/asif-kamal-107960423/)
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Computer Science
+- Medical Billing (learning)
+- Remote Administration
+
+## Projects
+
+Check out my repositories here on GitHub: [@abdyl9776-ctrl](https://github.com/abdyl9776-ctrl)
+
+## Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/asif-kamal-107960423/
+- GitHub: [@abdyl9776-ctrl](https://github.com/abdyl9776-ctrl)
